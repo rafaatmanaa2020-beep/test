@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>APEX Motors — تعديل السيارات | Car Modification</title>
+<meta name="description" content="APEX Motors: تعديل وتطوير السيارات، رفع الأداء، جنوط وتعليق، إكسسوارات خارجية وداخلية. Premium car modification and performance tuning.">
+<meta property="og:title" content="APEX Motors — Car Modification">
+<meta property="og:description" content="Performance tuning, wheels, suspension and bespoke styling.">
+<meta property="og:type" content="website">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500&family=Cairo:wght@200;300;400;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0a0b0c;--surf:#121416;--line:#26292d;--tx:#eceae4;--mut:#8f8d86;--acc:#b9a574;--on:#0a0b0c}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--tx);font-family:'Cairo',system-ui,sans-serif;font-weight:300;line-height:1.8}
+html[lang=en] body{font-family:'Cormorant Garamond',Georgia,serif;font-size:18px}
+h1,h2,h3{font-weight:300;letter-spacing:.14em;text-transform:uppercase;font-family:'Cormorant Garamond','Cairo',serif}
+html[lang=ar] h1,html[lang=ar] h2,html[lang=ar] h3{font-family:'Cairo',sans-serif;letter-spacing:.02em;text-transform:none;font-weight:200}
+header{position:fixed;top:0;inset-inline:0;z-index:30;display:flex;justify-content:space-between;align-items:center;padding:calc(18px + env(safe-area-inset-top,0px)) 5vw 18px;background:linear-gradient(#0a0b0cd9,#0a0b0c00)}
+.logo{font-family:'Cormorant Garamond',serif;letter-spacing:.5em;font-size:22px}
+nav{display:flex;gap:34px;font-size:12px;letter-spacing:.22em;text-transform:uppercase}
+nav a{color:var(--tx);text-decoration:none;opacity:.75}nav a:hover{opacity:1;color:var(--acc)}
+.chip{font:inherit;background:none;border:1px solid #ffffff40;color:var(--tx);padding:6px 16px;font-size:12px;letter-spacing:.15em;cursor:pointer}
+.chip:hover{border-color:var(--acc);color:var(--acc)}
+.hero{position:relative;height:100vh;min-height:560px;display:flex;flex-direction:column;justify-content:flex-end;padding:0 5vw 11vh;overflow:hidden;background:radial-gradient(ellipse at 70% 20%,#3a3526 0%,transparent 55%),linear-gradient(180deg,#14161a 0%,#0a0b0c 100%)}
+.hero svg{position:absolute;inset-inline:0;bottom:0;width:100%;height:52%;opacity:.95}
+.hero>div{position:relative;z-index:2;max-width:760px}
+.hero small{letter-spacing:.45em;font-size:11px;color:var(--acc);text-transform:uppercase}
+.hero h1{font-size:clamp(34px,6.4vw,78px);line-height:1.15;margin:16px 0 30px}
+.btn{display:inline-block;border:1px solid var(--tx);color:var(--tx);padding:14px 40px;font-size:12px;letter-spacing:.28em;text-transform:uppercase;text-decoration:none;background:none;cursor:pointer;font-family:inherit}
+.btn:hover,.btn.f{background:var(--tx);color:var(--on)}
+.btn.f:hover{background:var(--acc);border-color:var(--acc)}
+section{padding:110px 5vw;max-width:1280px;margin:auto}
+.ttl{margin-bottom:60px;max-width:620px}.ttl small{color:var(--acc);letter-spacing:.4em;font-size:11px;text-transform:uppercase}
+.ttl h2{font-size:clamp(28px,4.2vw,50px);margin:10px 0 14px}.ttl p{color:var(--mut)}
+.svc{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1px;background:var(--line);border:1px solid var(--line)}
+.svc div{background:var(--bg);padding:42px 30px;transition:.3s}
+.svc div:hover{background:var(--surf)}
+.svc b{display:block;color:var(--acc);font-family:'Cormorant Garamond',serif;font-size:14px;letter-spacing:.3em;font-weight:400;margin-bottom:22px}
+.svc h3{font-size:19px;margin-bottom:10px}.svc p{color:var(--mut);font-size:15px}
+.stages{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:26px}
+.stage{border:1px solid var(--line);padding:40px 30px;background:var(--surf)}
+.stage h3{font-size:24px;margin-bottom:6px}.stage .pw{color:var(--acc);font-size:34px;font-family:'Cormorant Garamond',serif;margin:14px 0}
+.stage ul{list-style:none;padding:0;color:var(--mut);font-size:15px}.stage li{padding:8px 0;border-top:1px solid var(--line)}
+.gal{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:18px}
+.g{aspect-ratio:16/10;position:relative;display:flex;align-items:flex-end;padding:22px;background:linear-gradient(135deg,var(--c1),var(--c2));border:1px solid var(--line);overflow:hidden}
+.g::after{content:"";position:absolute;inset:0;background:linear-gradient(transparent 40%,#000a)}
+.g span{position:relative;z-index:2;letter-spacing:.2em;font-size:12px;text-transform:uppercase}
+.book{display:grid;grid-template-columns:1fr 1fr;gap:70px;align-items:start}
+form{display:grid;gap:14px}
+input,select,textarea{background:none;border:0;border-bottom:1px solid var(--line);color:var(--tx);padding:14px 2px;font:inherit;outline:none;width:100%;border-radius:0}
+select option{background:var(--surf)}
+input:focus,select:focus,textarea:focus{border-color:var(--acc)}
+.info p{color:var(--mut);margin-top:18px}
+footer{border-top:1px solid var(--line);padding:34px 5vw;display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px;color:var(--mut);font-size:12px;letter-spacing:.18em;padding-bottom:calc(34px + env(safe-area-inset-bottom,0px))}
+@media(max-width:800px){nav{display:none}.book{grid-template-columns:1fr;gap:40px}section{padding:76px 5vw}}
+</style>
+</head>
+<body>
+<header>
+  <div class="logo">APEX</div>
+  <nav><a href="#services" data-t="n1"></a><a href="#stages" data-t="n2"></a><a href="#builds" data-t="n3"></a><a href="#book" data-t="n4"></a></nav>
+  <button class="chip" id="lang">EN</button>
+</header>
+
+<div class="hero">
+  <svg viewBox="0 0 1200 300" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+    <defs><linearGradient id="b" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2a2c30"/><stop offset="1" stop-color="#0a0b0c"/></linearGradient></defs>
+    <path d="M0 262H1200V300H0z" fill="#0a0b0c"/>
+    <path d="M250 232c-8 0-14-6-14-14v-34c0-12 8-22 20-26l92-26c10-3 16-10 24-18 14-14 30-22 52-22h230c34 0 54 8 78 26 10 8 24 14 40 16l106 16c22 3 38 18 38 40v28c0 8-6 14-14 14h-28a64 64 0 0 0-126 0H444a64 64 0 0 0-126 0z" fill="url(#b)" stroke="#b9a574" stroke-opacity=".5"/>
+    <path d="M430 128l30-34c8-8 18-12 30-12h190v46z M690 82h56c14 0 24 4 34 12l32 34H690z" fill="#0a0b0c" stroke="#b9a574" stroke-opacity=".35"/>
+    <g fill="#0a0b0c" stroke="#b9a574" stroke-opacity=".7"><circle cx="381" cy="232" r="48"/><circle cx="381" cy="232" r="26"/><circle cx="855" cy="232" r="48"/><circle cx="855" cy="232" r="26"/></g>
+    <path d="M0 262H1200" stroke="#b9a574" stroke-opacity=".25"/>
+  </svg>
+  <div>
+    <small data-t="eyebrow"></small>
+    <h1 data-t="h1"></h1>
+    <a class="btn f" href="#book" data-t="cta"></a>
+  </div>
+</div>
+
+<section id="services">
+  <div class="ttl"><small data-t="n1"></small><h2 data-t="sT"></h2><p data-t="sP"></p></div>
+  <div class="svc" id="svc"></div>
+</section>
+
+<section id="stages">
+  <div class="ttl"><small data-t="n2"></small><h2 data-t="stT"></h2><p data-t="stP"></p></div>
+  <div class="stages" id="stg"></div>
+</section>
+
+<section id="builds">
+  <div class="ttl"><small data-t="n3"></small><h2 data-t="bT"></h2><p data-t="bP"></p></div>
+  <div class="gal" id="gal"></div>
+</section>
+
+<section id="book">
+  <div class="book">
+    <div class="info ttl" style="margin:0"><small data-t="n4"></small><h2 data-t="kT"></h2><p data-t="kP"></p><p>Alexandria, Egypt<br>hello@example.com</p></div>
+    <form id="f">
+      <input id="nm" required data-ph="ph1">
+      <input id="ph" required type="tel" data-ph="ph2">
+      <input id="car" data-ph="ph3">
+      <select id="sv"></select>
+      <textarea id="msg" rows="3" data-ph="ph4"></textarea>
+      <button class="btn f" type="submit" data-t="send"></button>
+    </form>
+  </div>
+</section>
+<footer><span>© 2026 APEX MOTORS</span><span data-t="foot"></span></footer>
+
+<script>
+var WA="201000000000"; // غيّر الرقم برقمك مع كود الدولة بدون +
+var T={
+ar:{n1:"الخدمات",n2:"المراحل",n3:"أعمالنا",n4:"احجز",eyebrow:"تعديل وتطوير السيارات",h1:"قوة تُحَس، وتصميم لا يشبه أحدًا",cta:"احجز استشارة",
+sT:"ما نقدمه",sP:"نص تجريبي: نعدّل سيارتك بدقة وحرفية لتناسب ذوقك وأسلوب قيادتك.",
+stT:"مراحل رفع الأداء",stP:"اختر المرحلة المناسبة لسيارتك (الأرقام تجريبية).",
+bT:"من ورشتنا",bP:"صور تجريبية، استبدلها بصور أعمالك الحقيقية.",
+kT:"ابدأ مشروعك",kP:"املأ البيانات وسنتواصل معك على واتساب.",
+ph1:"الاسم",ph2:"رقم الهاتف",ph3:"موديل السيارة",ph4:"ماذا تريد أن تعدّل؟",send:"إرسال عبر واتساب",foot:"جميع الحقوق محفوظة",
+st:"المرحلة",hp:"زيادة تقريبية",
+sv:[["رفع الأداء","ضبط الماكينة، شكمان، فلاتر هواء، وبرمجة الكمبيوتر."],["الجنوط والتعليق","جنوط مخصصة، سوست، وخفض أو رفع الارتفاع."],["التصميم الخارجي","بودي كيت، سبويلر، ديكورات كربون وطلاء خاص."],["الداخلية","تنجيد جلد، إضاءة داخلية، وتجهيزات مخصصة."],["الصوت والإضاءة","أنظمة صوت، كشافات LED وليزر، وشاشات."],["الفرامل","طقم فرامل رياضي وأقراص مخرّمة."]],
+stg:[["المرحلة 1","+15%",["برمجة الكمبيوتر","فلتر هواء عالي التدفق","فحص شامل"]],["المرحلة 2","+30%",["شكمان رياضي","إنتركولر محسّن","برمجة مخصصة"]],["المرحلة 3","+50%",["تيربو أكبر","حقن وطلمبة وقود","تعديل ناقل الحركة"]]]},
+en:{n1:"Services",n2:"Stages",n3:"Our Work",n4:"Book",eyebrow:"Car Modification & Tuning",h1:"Power You Can Feel. A Design Like No Other.",cta:"Book a Consultation",
+sT:"What We Do",sP:"Placeholder text: we modify your car with precision and craft, tailored to your taste and driving style.",
+stT:"Performance Stages",stP:"Choose the right stage for your car (figures are placeholders).",
+bT:"From the Workshop",bP:"Placeholder visuals. Replace them with photos of your real builds.",
+kT:"Start Your Build",kP:"Fill in your details and we will reach you on WhatsApp.",
+ph1:"Name",ph2:"Phone number",ph3:"Car model",ph4:"What would you like to modify?",send:"Send via WhatsApp",foot:"All rights reserved",
+st:"Stage",hp:"Approx. gain",
+sv:[["Performance","Engine tuning, exhausts, air filters and ECU remapping."],["Wheels & Suspension","Custom wheels, coilovers, lowering or lifting."],["Exterior Styling","Body kits, spoilers, carbon trim and bespoke paint."],["Interior","Leather upholstery, ambient lighting and custom fitting."],["Audio & Lighting","Sound systems, LED and laser headlights, displays."],["Brakes","Sport brake kits and drilled discs."]],
+stg:[["Stage 1","+15%",["ECU remap","High-flow air filter","Full inspection"]],["Stage 2","+30%",["Sport exhaust","Upgraded intercooler","Custom tune"]],["Stage 3","+50%",["Larger turbo","Injectors & fuel pump","Transmission upgrade"]]]}
+};
+var builds=[["#2b2f36","#0c0d0f","Stage 2 · Range"],["#3b3426","#0c0d0f","Custom Wheels"],["#22302b","#0c0d0f","Body Kit"],["#33262a","#0c0d0f","Interior"]];
+var lang="ar";
+function render(){
+  var t=T[lang],h=document.documentElement;
+  h.lang=lang;h.dir=lang==="ar"?"rtl":"ltr";
+  document.querySelectorAll("[data-t]").forEach(function(e){e.textContent=t[e.dataset.t]});
+  document.querySelectorAll("[data-ph]").forEach(function(e){e.placeholder=t[e.dataset.ph]});
+  document.getElementById("lang").textContent=lang==="ar"?"EN":"عربي";
+  document.getElementById("svc").innerHTML=t.sv.map(function(s,i){return '<div><b>0'+(i+1)+'</b><h3>'+s[0]+'</h3><p>'+s[1]+'</p></div>'}).join("");
+  document.getElementById("stg").innerHTML=t.stg.map(function(s){return '<div class="stage"><h3>'+s[0]+'</h3><div class="pw">'+s[1]+'</div><ul>'+s[2].map(function(x){return '<li>'+x+'</li>'}).join("")+'</ul></div>'}).join("");
+  document.getElementById("gal").innerHTML=builds.map(function(b){return '<div class="g" style="--c1:'+b[0]+';--c2:'+b[1]+'"><span>'+b[2]+'</span></div>'}).join("");
+  var sel=document.getElementById("sv"),cur=sel.selectedIndex;
+  sel.innerHTML=t.sv.map(function(s){return '<option>'+s[0]+'</option>'}).join("");
+  sel.selectedIndex=cur<0?0:cur;
+}
+document.getElementById("lang").onclick=function(){lang=lang==="ar"?"en":"ar";render()};
+document.getElementById("f").onsubmit=function(e){
+  e.preventDefault();
+  var g=function(i){return document.getElementById(i).value};
+  var m=(lang==="ar"?"طلب جديد%0Aالاسم: ":"New request%0AName: ")+encodeURIComponent(g("nm"))+"%0A"+(lang==="ar"?"الهاتف: ":"Phone: ")+encodeURIComponent(g("ph"))+"%0A"+(lang==="ar"?"السيارة: ":"Car: ")+encodeURIComponent(g("car"))+"%0A"+(lang==="ar"?"الخدمة: ":"Service: ")+encodeURIComponent(g("sv"))+"%0A"+encodeURIComponent(g("msg"));
+  window.open("https://wa.me/"+WA+"?text="+m,"_blank");
+};
+render();
+</script>
+</body>
+</html>
